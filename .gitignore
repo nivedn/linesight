@@ -16,3 +16,8 @@ models/
 
 # macOS
 .DS_Store
+
+# secrets: never in a public repo
+.env
+.env.*
+kaggle.json
