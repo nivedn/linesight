@@ -1,0 +1,18 @@
+# Python caches
+__pycache__/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+
+# environment
+.venv/
+
+# datasets, weights, converted models: never in git
+data/
+models/
+*.mp4
+*.safetensors
+*.mlpackage
+
+# macOS
+.DS_Store
